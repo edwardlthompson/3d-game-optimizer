@@ -60,6 +60,7 @@ _No cloud agent items._
 <!-- parallel_exception: independent news follow-ups; run sequentially -->
 
 1. 🔲 [AGENT] Rebuild on .NET 8.0.34 and bump Microsoft.* packages — scope: src/ (news P1, 2026-11-13) https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-november-2026-servicing-updates/
+2. 🔲 [AGENT] Move to .NET 10 LTS (net10.0-windows10.0.19041.0, CI setup-dotnet 10.0.x, Microsoft.* and Windows App SDK bumps) — scope: src/,.github/workflows/ (news P1, 2026-12-09) https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/
 
 
 ## Archive

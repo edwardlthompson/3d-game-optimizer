@@ -55,3 +55,15 @@ Catch-up for Nov 17–18 (the daily brief did not run those mornings).
 **News and updates**
 
 - Socket found 13 malicious NuGet packages (Nov 23) that pose as WinUI 3 and WPF button controls in fake 'home assessment' job projects for Windows .NET developers; building or running them pulled a further payload and staged a DLL side-loading pair. No action unless someone installs an unsolicited assessment zip; do not add those packages. [Socket](https://socket.dev/blog/malicious-nuget-packages-fake-job-assessments)
+
+## 2026-12-09
+
+**News and updates**
+
+- .NET 8 and .NET 9 reached end of support on Nov 10, 2026, and Microsoft's [December 8 servicing update](https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/) is the first Patch Tuesday they don't get. It fixes 26 CVEs in .NET 10 ([10.0.16](https://github.com/dotnet/core/releases/tag/v10.0.16)) and .NET 11 (11.0.1), including a .NET remote code execution bug (CVE-2026-133293), two Microsoft QUIC RCEs (CVE-2026-135352, CVE-2026-139922), a NuGet client RCE in the .NET 10 SDK (CVE-2026-136567), two .NET security feature bypasses and a long list of ASP.NET Core denial-of-service fixes; Microsoft's advice is to move to .NET 10 or 11 immediately. 3d-game-optimizer targets `net8.0` and `net8.0-windows10.0.19041.0` (WinUI 3 on Windows App SDK 2.2.0) and its CI installs `dotnet-version: "8.0.x"`, so the app and its elevated helper now run on an unpatched runtime. The open 2026-11-13 "Rebuild on .NET 8.0.34" rows are superseded: 8.0.x gets no more fixes.
+
+- Windows App SDK [2.7.2](https://github.com/microsoft/WindowsAppSDK/releases/tag/v2.7.2) (Dec 8) updates Windows ML to 2.5.103, so `ExecutionProviderCatalog.FindAllProviders` now returns the WebGPU execution provider by default. The repo is on Windows App SDK 2.2.0; worth folding into the .NET 10 move as a package bump, no separate task.
+
+**Tasks for the planning agent**
+
+- [x] Move 3d-game-optimizer to .NET 10 LTS: retarget `net8.0`/`net8.0-windows10.0.19041.0` to `net10.0`/`net10.0-windows10.0.19041.0`, switch CI `setup-dotnet` to 10.0.x, bump Microsoft.* packages (and Windows App SDK) and rebuild the app and elevated helper — Since Nov 10 .NET 8 gets no security fixes, and December's 26 CVEs (incl. .NET and QUIC RCEs) are fixed only in .NET 10/11. Label: `[AGENT]` · Priority: P1 · https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/ (synced to BUILD_PLAN)
