@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "updatedAt": "2026-06-15",
+  "updatedAt": "2026-12-21",
   "apps": {
     "1252830": {
       "points": [
@@ -8,9 +8,14 @@
           "date": "2026-06-15",
           "priceUsd": 17.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 17.99,
+      "lowUsd": 1.79,
       "highUsd": 17.99
     },
     "752590": {
@@ -19,9 +24,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 3.99,
       "highUsd": 39.99
     },
     "1182900": {
@@ -30,9 +40,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 14.99,
       "highUsd": 49.99
     },
     "2233120": {
@@ -41,9 +56,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "2695430": {
@@ -52,9 +72,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 14.99,
       "highUsd": 29.99
     },
     "427410": {
@@ -63,9 +88,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 27.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 27.99,
       "highUsd": 34.99
     },
     "1721110": {
@@ -74,9 +104,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.49,
       "highUsd": 24.99
     },
     "1234430": {
@@ -85,9 +120,14 @@
           "date": "2026-06-15",
           "priceUsd": 3.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 3.99,
+      "lowUsd": 1.99,
       "highUsd": 3.99
     },
     "1765780": {
@@ -96,9 +136,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.49,
       "highUsd": 24.99
     },
     "1271400": {
@@ -107,9 +152,14 @@
           "date": "2026-06-15",
           "priceUsd": 17.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": true
         }
       ],
-      "lowUsd": 17.99,
+      "lowUsd": 9.89,
       "highUsd": 17.99
     },
     "1701520": {
@@ -118,9 +168,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 4.99,
       "highUsd": 24.99
     },
     "935400": {
@@ -129,9 +184,14 @@
           "date": "2026-06-15",
           "priceUsd": 6.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.04,
+          "onSale": true
         }
       ],
-      "lowUsd": 6.99,
+      "lowUsd": 1.04,
       "highUsd": 6.99
     },
     "3205190": {
@@ -140,9 +200,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 7.49,
       "highUsd": 14.99
     },
     "3655390": {
@@ -151,9 +216,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 20.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 20.99,
       "highUsd": 29.99
     },
     "1150440": {
@@ -162,9 +232,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 11.99,
       "highUsd": 39.99
     },
     "1549970": {
@@ -173,9 +248,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "673190": {
@@ -184,9 +264,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 0.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 0.99,
       "highUsd": 9.99
     },
     "1310410": {
@@ -195,9 +280,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 9.99,
       "highUsd": 39.99
     },
     "2089250": {
@@ -206,9 +296,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 13.99,
       "highUsd": 19.99
     },
     "3763620": {
@@ -228,9 +323,14 @@
           "date": "2026-06-15",
           "priceUsd": 6.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.14,
+          "onSale": true
         }
       ],
-      "lowUsd": 6.99,
+      "lowUsd": 3.14,
       "highUsd": 6.99
     },
     "673130": {
@@ -239,15 +339,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 5.99,
       "highUsd": 19.99
     },
     "2453920": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 6.66,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 6.66,
           "onSale": false
         }
@@ -261,9 +371,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.49,
       "highUsd": 24.99
     },
     "254370": {
@@ -272,9 +387,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "2399830": {
@@ -283,9 +403,14 @@
           "date": "2026-06-15",
           "priceUsd": 44.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 44.99,
+      "lowUsd": 11.24,
       "highUsd": 44.99
     },
     "48190": {
@@ -294,9 +419,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "33230": {
@@ -305,9 +435,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "2208920": {
@@ -316,9 +451,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "2271200": {
@@ -327,15 +467,25 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 3.99,
       "highUsd": 9.99
     },
     "3917090": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 23.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 23.99,
           "onSale": false
         }
@@ -349,6 +499,11 @@
           "date": "2026-06-15",
           "priceUsd": 8.74,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.74,
+          "onSale": false
         }
       ],
       "lowUsd": 8.74,
@@ -360,9 +515,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 11.99,
       "highUsd": 19.99
     },
     "361420": {
@@ -371,9 +531,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.99,
       "highUsd": 29.99
     },
     "668580": {
@@ -382,9 +547,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 11.99,
       "highUsd": 59.99
     },
     "484900": {
@@ -393,10 +563,15 @@
           "date": "2026-06-15",
           "priceUsd": 2.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": false
         }
       ],
       "lowUsd": 2.99,
-      "highUsd": 2.99
+      "highUsd": 5.99
     },
     "2457220": {
       "points": [
@@ -404,9 +579,14 @@
           "date": "2026-06-15",
           "priceUsd": 32.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 24.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 32.49,
+      "lowUsd": 24.99,
       "highUsd": 32.49
     },
     "924970": {
@@ -415,9 +595,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "2275020": {
@@ -426,9 +611,14 @@
           "date": "2026-06-15",
           "priceUsd": 6.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 6.99,
+      "lowUsd": 4.19,
       "highUsd": 6.99
     },
     "2141730": {
@@ -437,9 +627,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 6.99,
       "highUsd": 9.99
     },
     "3094480": {
@@ -448,9 +643,14 @@
           "date": "2026-06-15",
           "priceUsd": 12.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 12.99,
+      "lowUsd": 5.19,
       "highUsd": 12.99
     },
     "1086940": {
@@ -459,9 +659,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 38.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 38.99,
       "highUsd": 59.99
     },
     "1493640": {
@@ -470,9 +675,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 12.49,
       "highUsd": 49.99
     },
     "35140": {
@@ -481,9 +691,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 2.99,
       "highUsd": 19.99
     },
     "200260": {
@@ -492,9 +707,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "284160": {
@@ -503,9 +723,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 19.99,
       "highUsd": 24.99
     },
     "1309620": {
@@ -514,9 +739,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "620980": {
@@ -525,9 +755,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 14.99,
       "highUsd": 29.99
     },
     "1146310": {
@@ -536,9 +771,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 6.99,
       "highUsd": 34.99
     },
     "409720": {
@@ -547,9 +787,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "8870": {
@@ -558,9 +803,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.0,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.0,
       "highUsd": 29.99
     },
     "409710": {
@@ -569,9 +819,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "2222540": {
@@ -580,9 +835,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "362890": {
@@ -591,9 +851,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 2.99,
       "highUsd": 19.99
     },
     "2358720": {
@@ -602,9 +867,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 41.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 41.99,
       "highUsd": 59.99
     },
     "1621560": {
@@ -613,15 +883,25 @@
           "date": "2026-06-15",
           "priceUsd": 17.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 17.99,
+      "lowUsd": 13.49,
       "highUsd": 17.99
     },
     "1092660": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 5.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 5.99,
           "onSale": false
         }
@@ -635,9 +915,14 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.99,
+      "lowUsd": 1.99,
       "highUsd": 7.99
     },
     "692850": {
@@ -646,9 +931,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 9.99,
       "highUsd": 39.99
     },
     "2406770": {
@@ -657,9 +947,14 @@
           "date": "2026-06-15",
           "priceUsd": 33.32,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 24.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 33.32,
+      "lowUsd": 24.99,
       "highUsd": 33.32
     },
     "49520": {
@@ -668,15 +963,25 @@
           "date": "2026-06-15",
           "priceUsd": 4.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.99,
+      "lowUsd": 1.99,
       "highUsd": 4.99
     },
     "397540": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 5.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 5.99,
           "onSale": false
         }
@@ -690,9 +995,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.89,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.89,
+      "lowUsd": 2.99,
       "highUsd": 9.89
     },
     "2161050": {
@@ -701,9 +1011,14 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.99,
+      "lowUsd": 6.99,
       "highUsd": 7.99
     },
     "1286350": {
@@ -712,9 +1027,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "1623940": {
@@ -723,9 +1043,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.39,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.39,
       "highUsd": 29.99
     },
     "738520": {
@@ -734,9 +1059,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 2.49,
       "highUsd": 24.99
     },
     "552100": {
@@ -745,9 +1075,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 13.99,
       "highUsd": 19.99
     },
     "1178830": {
@@ -756,9 +1091,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 7.99,
       "highUsd": 19.99
     },
     "1293730": {
@@ -767,15 +1107,25 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 1.49,
       "highUsd": 9.99
     },
     "2153350": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 7.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 7.99,
           "onSale": false
         }
@@ -789,15 +1139,25 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 3.99,
       "highUsd": 39.99
     },
     "2767450": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 0.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 0.99,
           "onSale": false
         }
@@ -811,9 +1171,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.49,
       "highUsd": 24.99
     },
     "399810": {
@@ -822,9 +1187,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 2.99,
       "highUsd": 19.99
     },
     "204450": {
@@ -833,9 +1203,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 1.49,
       "highUsd": 14.99
     },
     "1042490": {
@@ -844,9 +1219,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "1623120": {
@@ -855,9 +1235,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 4.99,
       "highUsd": 9.99
     },
     "2597570": {
@@ -866,9 +1251,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 6.99,
       "highUsd": 19.99
     },
     "1824220": {
@@ -877,9 +1267,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 3.99,
       "highUsd": 39.99
     },
     "1153640": {
@@ -888,9 +1283,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 1.24,
       "highUsd": 24.99
     },
     "2982340": {
@@ -899,15 +1299,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 14.99,
       "highUsd": 19.99
     },
     "1774380": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 89.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 89.99,
           "onSale": false
         }
@@ -921,9 +1331,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "1903340": {
@@ -932,9 +1347,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 34.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 34.99,
       "highUsd": 39.99
     },
     "968870": {
@@ -943,9 +1363,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.39,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.39,
       "highUsd": 19.99
     },
     "879000": {
@@ -954,9 +1379,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "440900": {
@@ -965,9 +1395,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "2235020": {
@@ -976,9 +1411,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "3669870": {
@@ -987,9 +1427,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 47.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 47.99,
       "highUsd": 59.99
     },
     "774801": {
@@ -998,9 +1443,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 7.49,
       "highUsd": 9.99
     },
     "3843400": {
@@ -1009,9 +1459,14 @@
           "date": "2026-06-15",
           "priceUsd": 11.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.51,
+          "onSale": true
         }
       ],
-      "lowUsd": 11.99,
+      "lowUsd": 5.51,
       "highUsd": 11.99
     },
     "1378990": {
@@ -1020,15 +1475,25 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "852300": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 14.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 14.99,
           "onSale": false
         }
@@ -1042,6 +1507,11 @@
           "date": "2026-06-15",
           "priceUsd": 17.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.49,
+          "onSale": false
         }
       ],
       "lowUsd": 17.49,
@@ -1053,9 +1523,14 @@
           "date": "2026-06-15",
           "priceUsd": 17.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 10.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 17.99,
+      "lowUsd": 10.79,
       "highUsd": 17.99
     },
     "2101960": {
@@ -1064,9 +1539,14 @@
           "date": "2026-06-15",
           "priceUsd": 35.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 35.99,
+      "lowUsd": 29.99,
       "highUsd": 35.99
     },
     "17300": {
@@ -1075,9 +1555,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "108800": {
@@ -1086,9 +1571,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "1313140": {
@@ -1097,9 +1587,14 @@
           "date": "2026-06-15",
           "priceUsd": 12.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 12.49,
+      "lowUsd": 9.99,
       "highUsd": 12.49
     },
     "1091500": {
@@ -1108,9 +1603,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 17.99,
       "highUsd": 59.99
     },
     "2924850": {
@@ -1119,9 +1619,14 @@
           "date": "2026-06-15",
           "priceUsd": 4.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.99,
+      "lowUsd": 2.49,
       "highUsd": 4.99
     },
     "1167450": {
@@ -1130,9 +1635,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 9.99,
       "highUsd": 49.99
     },
     "1869500": {
@@ -1141,9 +1651,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.9,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.95,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.9,
+      "lowUsd": 9.95,
       "highUsd": 19.9
     },
     "1839940": {
@@ -1152,15 +1667,25 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "335300": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 39.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 39.99,
           "onSale": false
         }
@@ -1174,6 +1699,11 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 59.99,
+          "onSale": false
         }
       ],
       "lowUsd": 59.99,
@@ -1183,6 +1713,11 @@
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 39.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 39.99,
           "onSale": false
         }
@@ -1196,9 +1731,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.39,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 12.39,
       "highUsd": 39.99
     },
     "710920": {
@@ -1207,9 +1747,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 4.49,
       "highUsd": 29.99
     },
     "606280": {
@@ -1218,9 +1763,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 5.99,
       "highUsd": 39.99
     },
     "2989180": {
@@ -1229,9 +1779,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 9.99,
       "highUsd": 24.99
     },
     "1530470": {
@@ -1240,9 +1795,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 11.99,
       "highUsd": 29.99
     },
     "842100": {
@@ -1251,9 +1811,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.99,
       "highUsd": 29.99
     },
     "1259420": {
@@ -1262,9 +1827,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 13.19,
       "highUsd": 39.99
     },
     "2541400": {
@@ -1273,9 +1843,14 @@
           "date": "2026-06-15",
           "priceUsd": 4.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.99,
+      "lowUsd": 2.49,
       "highUsd": 4.99
     },
     "934700": {
@@ -1284,15 +1859,25 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 4.99,
       "highUsd": 49.99
     },
     "427190": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -1306,9 +1891,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 7.99,
       "highUsd": 19.99
     },
     "47780": {
@@ -1317,9 +1907,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "1676130": {
@@ -1328,9 +1923,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 11.24,
       "highUsd": 24.99
     },
     "2570740": {
@@ -1339,9 +1939,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 1.19,
       "highUsd": 9.99
     },
     "4123950": {
@@ -1350,9 +1955,14 @@
           "date": "2026-06-15",
           "priceUsd": 6.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.94,
+          "onSale": true
         }
       ],
-      "lowUsd": 6.99,
+      "lowUsd": 5.94,
       "highUsd": 6.99
     },
     "1850570": {
@@ -1361,15 +1971,25 @@
           "date": "2026-06-15",
           "priceUsd": 13.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 13.99,
+      "lowUsd": 9.99,
       "highUsd": 13.99
     },
     "894020": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 3.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 3.99,
           "onSale": false
         }
@@ -1383,9 +2003,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 8.99,
       "highUsd": 29.99
     },
     "1345890": {
@@ -1394,9 +2019,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "428660": {
@@ -1405,9 +2035,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 4.49,
       "highUsd": 24.99
     },
     "803330": {
@@ -1416,9 +2051,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "337000": {
@@ -1427,9 +2067,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.99,
       "highUsd": 29.99
     },
     "601150": {
@@ -1438,9 +2083,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "690790": {
@@ -1449,9 +2099,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 13.99,
       "highUsd": 19.99
     },
     "403640": {
@@ -1460,9 +2115,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "536280": {
@@ -1471,9 +2131,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.89,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": false
         }
       ],
-      "lowUsd": 9.89,
+      "lowUsd": 8.99,
       "highUsd": 9.89
     },
     "1522160": {
@@ -1482,9 +2147,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 13.19,
       "highUsd": 39.99
     },
     "2592160": {
@@ -1493,15 +2163,25 @@
           "date": "2026-06-15",
           "priceUsd": 23.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 22.49,
+          "onSale": false
         }
       ],
-      "lowUsd": 23.99,
+      "lowUsd": 22.49,
       "highUsd": 23.99
     },
     "1216060": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 49.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 49.99,
           "onSale": false
         }
@@ -1515,9 +2195,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 9.89,
       "highUsd": 29.99
     },
     "2311060": {
@@ -1526,9 +2211,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 7.49,
       "highUsd": 14.99
     },
     "454650": {
@@ -1537,9 +2227,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "1790600": {
@@ -1548,9 +2243,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 29.99,
       "highUsd": 34.99
     },
     "2436570": {
@@ -1559,9 +2259,14 @@
           "date": "2026-06-15",
           "priceUsd": 27.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 27.99,
+      "lowUsd": 13.99,
       "highUsd": 27.99
     },
     "1072420": {
@@ -1570,9 +2275,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 24.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 24.99,
       "highUsd": 49.99
     },
     "2701660": {
@@ -1581,9 +2291,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 29.99,
       "highUsd": 59.99
     },
     "2021210": {
@@ -1592,9 +2307,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 19.99,
       "highUsd": 49.99
     },
     "739650": {
@@ -1603,9 +2323,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "770390": {
@@ -1614,9 +2339,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "945710": {
@@ -1625,9 +2355,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "3122170": {
@@ -1636,9 +2371,14 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 0.87,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.99,
+      "lowUsd": 0.87,
       "highUsd": 7.99
     },
     "2353690": {
@@ -1647,10 +2387,15 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.39,
+          "onSale": false
         }
       ],
       "lowUsd": 7.99,
-      "highUsd": 7.99
+      "highUsd": 11.39
     },
     "718650": {
       "points": [
@@ -1658,9 +2403,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "2625420": {
@@ -1669,9 +2419,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.49,
       "highUsd": 24.99
     },
     "1101190": {
@@ -1680,9 +2435,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 2.99,
       "highUsd": 14.99
     },
     "587520": {
@@ -1691,10 +2451,15 @@
           "date": "2026-06-15",
           "priceUsd": 1.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": false
         }
       ],
       "lowUsd": 1.49,
-      "highUsd": 1.49
+      "highUsd": 1.99
     },
     "239140": {
       "points": [
@@ -1702,9 +2467,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 2.49,
       "highUsd": 24.99
     },
     "1039890": {
@@ -1713,9 +2483,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 9.59,
       "highUsd": 59.99
     },
     "415590": {
@@ -1724,15 +2499,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "715560": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 6.24,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 6.24,
           "onSale": false
         }
@@ -1746,9 +2531,14 @@
           "date": "2026-06-15",
           "priceUsd": 16.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.34,
+          "onSale": true
         }
       ],
-      "lowUsd": 16.99,
+      "lowUsd": 9.34,
       "highUsd": 16.99
     },
     "1836730": {
@@ -1757,9 +2547,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.49,
       "highUsd": 24.99
     },
     "975950": {
@@ -1768,9 +2563,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "1245620": {
@@ -1779,9 +2579,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 38.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 38.99,
       "highUsd": 59.99
     },
     "359320": {
@@ -1790,15 +2595,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "1369630": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -1812,15 +2627,25 @@
           "date": "2026-06-15",
           "priceUsd": 17.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.21,
+          "onSale": true
         }
       ],
-      "lowUsd": 17.99,
+      "lowUsd": 14.21,
       "highUsd": 17.99
     },
     "2786830": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 3.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 3.99,
           "onSale": false
         }
@@ -1834,9 +2659,14 @@
           "date": "2026-06-15",
           "priceUsd": 8.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.05,
+          "onSale": true
         }
       ],
-      "lowUsd": 8.99,
+      "lowUsd": 3.05,
       "highUsd": 8.99
     },
     "2377280": {
@@ -1845,9 +2675,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 23.99,
       "highUsd": 39.99
     },
     "1996390": {
@@ -1856,15 +2691,25 @@
           "date": "2026-06-15",
           "priceUsd": 18.74,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 18.74,
+      "lowUsd": 12.49,
       "highUsd": 18.74
     },
     "3697290": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 15.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 15.99,
           "onSale": false
         }
@@ -1878,9 +2723,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 8.99,
       "highUsd": 29.99
     },
     "227300": {
@@ -1889,9 +2739,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "3324980": {
@@ -1900,9 +2755,14 @@
           "date": "2026-06-15",
           "priceUsd": 16.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 16.99,
+      "lowUsd": 6.79,
       "highUsd": 16.99
     },
     "1128920": {
@@ -1911,15 +2771,25 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 9.99,
       "highUsd": 49.99
     },
     "1516940": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 1.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 1.99,
           "onSale": false
         }
@@ -1933,9 +2803,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 9.99,
       "highUsd": 49.99
     },
     "987840": {
@@ -1944,9 +2819,14 @@
           "date": "2026-06-15",
           "priceUsd": 44.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 44.99,
+      "lowUsd": 11.24,
       "highUsd": 44.99
     },
     "1330470": {
@@ -1955,9 +2835,14 @@
           "date": "2026-06-15",
           "priceUsd": 15.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 15.99,
+      "lowUsd": 3.99,
       "highUsd": 15.99
     },
     "377160": {
@@ -1966,9 +2851,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "1107750": {
@@ -1977,9 +2867,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "1137350": {
@@ -1988,9 +2883,14 @@
           "date": "2026-06-15",
           "priceUsd": 16.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.39,
+          "onSale": true
         }
       ],
-      "lowUsd": 16.99,
+      "lowUsd": 3.39,
       "highUsd": 16.99
     },
     "2909400": {
@@ -1999,9 +2899,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 7.49,
       "highUsd": 19.99
     },
     "1462040": {
@@ -2010,9 +2915,14 @@
           "date": "2026-06-15",
           "priceUsd": 13.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 13.99,
+      "lowUsd": 7.19,
       "highUsd": 13.99
     },
     "1669480": {
@@ -2021,15 +2931,25 @@
           "date": "2026-06-15",
           "priceUsd": 32.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 32.99,
+      "lowUsd": 17.49,
       "highUsd": 32.99
     },
     "383870": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 19.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 19.99,
           "onSale": false
         }
@@ -2043,9 +2963,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 13.99,
       "highUsd": 24.99
     },
     "747660": {
@@ -2054,15 +2979,25 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "1832040": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -2076,9 +3011,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 11.99,
       "highUsd": 14.99
     },
     "1590910": {
@@ -2087,9 +3027,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "2272250": {
@@ -2098,9 +3043,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 6.24,
       "highUsd": 24.99
     },
     "3194360": {
@@ -2109,9 +3059,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "1931730": {
@@ -2120,9 +3075,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 4.99,
       "highUsd": 24.99
     },
     "1551360": {
@@ -2131,9 +3091,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 23.99,
       "highUsd": 29.99
     },
     "2299660": {
@@ -2142,15 +3107,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 11.99,
       "highUsd": 19.99
     },
     "2496000": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 19.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 19.99,
           "onSale": false
         }
@@ -2164,9 +3139,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 15.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 15.99,
       "highUsd": 19.99
     },
     "581320": {
@@ -2175,9 +3155,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "2357000": {
@@ -2186,15 +3171,25 @@
           "date": "2026-06-15",
           "priceUsd": 7.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.49,
+      "lowUsd": 5.99,
       "highUsd": 7.49
     },
     "1129580": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 17.49,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 17.49,
           "onSale": false
         }
@@ -2208,15 +3203,25 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 32.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 32.49,
       "highUsd": 49.99
     },
     "2138710": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -2230,9 +3235,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 5.49,
       "highUsd": 9.99
     },
     "2124490": {
@@ -2241,9 +3251,14 @@
           "date": "2026-06-15",
           "priceUsd": 69.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 69.99,
+      "lowUsd": 19.59,
       "highUsd": 69.99
     },
     "2947440": {
@@ -2252,9 +3267,14 @@
           "date": "2026-06-15",
           "priceUsd": 69.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 69.99,
+      "lowUsd": 19.59,
       "highUsd": 69.99
     },
     "691280": {
@@ -2263,9 +3283,14 @@
           "date": "2026-06-15",
           "priceUsd": 18.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 18.99,
+      "lowUsd": 3.79,
       "highUsd": 18.99
     },
     "1548850": {
@@ -2274,9 +3299,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 23.99,
       "highUsd": 39.99
     },
     "2550480": {
@@ -2285,9 +3315,14 @@
           "date": "2026-06-15",
           "priceUsd": 4.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 0.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.99,
+      "lowUsd": 0.99,
       "highUsd": 4.99
     },
     "2814060": {
@@ -2296,9 +3331,14 @@
           "date": "2026-06-15",
           "priceUsd": 12.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 12.99,
+      "lowUsd": 2.59,
       "highUsd": 12.99
     },
     "667600": {
@@ -2307,9 +3347,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 7.49,
       "highUsd": 9.99
     },
     "252330": {
@@ -2318,9 +3363,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 6.99,
       "highUsd": 19.99
     },
     "2631250": {
@@ -2329,9 +3379,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 14.99,
       "highUsd": 49.99
     },
     "768200": {
@@ -2340,9 +3395,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 6.99,
       "highUsd": 34.99
     },
     "544330": {
@@ -2351,9 +3411,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "312660": {
@@ -2362,9 +3427,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "1867530": {
@@ -2373,9 +3443,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 7.99,
       "highUsd": 39.99
     },
     "1096570": {
@@ -2384,9 +3459,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "1237320": {
@@ -2395,9 +3475,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 9.99,
       "highUsd": 39.99
     },
     "2486820": {
@@ -2406,9 +3491,14 @@
           "date": "2026-06-15",
           "priceUsd": 69.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 69.99,
+      "lowUsd": 19.99,
       "highUsd": 69.99
     },
     "2022670": {
@@ -2417,9 +3507,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 11.99,
       "highUsd": 39.99
     },
     "544750": {
@@ -2428,9 +3523,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "2646460": {
@@ -2439,9 +3539,14 @@
           "date": "2026-06-15",
           "priceUsd": 23.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 23.99,
+      "lowUsd": 17.99,
       "highUsd": 23.99
     },
     "2429240": {
@@ -2450,15 +3555,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.39,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 2.39,
       "highUsd": 19.99
     },
     "1602080": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 39.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 39.99,
           "onSale": false
         }
@@ -2472,9 +3587,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.09,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.09,
       "highUsd": 29.99
     },
     "1214650": {
@@ -2483,9 +3603,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "2747330": {
@@ -2494,9 +3619,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 7.99,
       "highUsd": 9.99
     },
     "2478640": {
@@ -2505,9 +3635,14 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.99,
+      "lowUsd": 1.59,
       "highUsd": 7.99
     },
     "1817070": {
@@ -2516,9 +3651,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 23.99,
       "highUsd": 59.99
     },
     "1213700": {
@@ -2527,9 +3667,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "1282150": {
@@ -2538,9 +3683,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 9.99,
       "highUsd": 39.99
     },
     "2479650": {
@@ -2549,9 +3699,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "1549690": {
@@ -2560,9 +3715,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.74,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 3.74,
       "highUsd": 14.99
     },
     "996580": {
@@ -2571,9 +3731,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 3.99,
       "highUsd": 39.99
     },
     "393380": {
@@ -2582,9 +3747,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "736220": {
@@ -2593,9 +3763,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 7.99,
       "highUsd": 19.99
     },
     "1172380": {
@@ -2604,9 +3779,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 7.99,
       "highUsd": 39.99
     },
     "1774580": {
@@ -2615,9 +3795,14 @@
           "date": "2026-06-15",
           "priceUsd": 69.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 10.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 69.99,
+      "lowUsd": 10.49,
       "highUsd": 69.99
     },
     "32440": {
@@ -2626,9 +3811,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 7.99,
       "highUsd": 19.99
     },
     "32500": {
@@ -2637,9 +3827,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "1716740": {
@@ -2648,9 +3843,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 24.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 24.99,
       "highUsd": 49.99
     },
     "1631270": {
@@ -2659,9 +3859,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "495420": {
@@ -2670,10 +3875,15 @@
           "date": "2026-06-15",
           "priceUsd": 5.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": false
         }
       ],
       "lowUsd": 5.99,
-      "highUsd": 5.99
+      "highUsd": 7.49
     },
     "3489700": {
       "points": [
@@ -2681,15 +3891,25 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 40.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 40.19,
       "highUsd": 59.99
     },
     "2164030": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 14.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 14.99,
           "onSale": false
         }
@@ -2703,15 +3923,25 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 14.99,
       "highUsd": 29.99
     },
     "1364780": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 19.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 19.99,
           "onSale": false
         }
@@ -2725,10 +3955,15 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": false
         }
       ],
       "lowUsd": 9.99,
-      "highUsd": 9.99
+      "highUsd": 19.99
     },
     "1614270": {
       "points": [
@@ -2736,9 +3971,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.99,
       "highUsd": 29.99
     },
     "1612420": {
@@ -2747,15 +3987,25 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 7.49,
       "highUsd": 14.99
     },
     "1295220": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 8.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 8.99,
           "onSale": false
         }
@@ -2769,6 +4019,11 @@
           "date": "2026-06-15",
           "priceUsd": 16.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 16.99,
+          "onSale": false
         }
       ],
       "lowUsd": 16.99,
@@ -2780,9 +4035,14 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.99,
+      "lowUsd": 1.59,
       "highUsd": 7.99
     },
     "813630": {
@@ -2791,9 +4051,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 2.99,
       "highUsd": 19.99
     },
     "1869290": {
@@ -2802,9 +4067,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 23.99,
       "highUsd": 29.99
     },
     "774791": {
@@ -2813,9 +4083,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "1645820": {
@@ -2824,9 +4099,14 @@
           "date": "2026-06-15",
           "priceUsd": 11.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 11.99,
+      "lowUsd": 5.99,
       "highUsd": 11.99
     },
     "1858630": {
@@ -2835,15 +4115,25 @@
           "date": "2026-06-15",
           "priceUsd": 23.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 23.99,
+      "lowUsd": 14.99,
       "highUsd": 23.99
     },
     "626690": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 4.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 4.99,
           "onSale": false
         }
@@ -2857,9 +4147,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 11.99,
       "highUsd": 39.99
     },
     "865610": {
@@ -2868,9 +4163,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 4.99,
       "highUsd": 24.99
     },
     "740130": {
@@ -2879,15 +4179,25 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 13.99,
       "highUsd": 49.99
     },
     "1436920": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -2901,9 +4211,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 8.99,
       "highUsd": 29.99
     },
     "389730": {
@@ -2912,9 +4227,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 5.99,
       "highUsd": 39.99
     },
     "1778820": {
@@ -2923,9 +4243,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 23.99,
       "highUsd": 39.99
     },
     "1486920": {
@@ -2934,9 +4259,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "954740": {
@@ -2945,9 +4275,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 7.99,
       "highUsd": 39.99
     },
     "1120480": {
@@ -2956,15 +4291,25 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 2.49,
       "highUsd": 9.99
     },
     "979690": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 29.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 29.99,
           "onSale": false
         }
@@ -2978,9 +4323,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 4.99,
       "highUsd": 24.99
     },
     "792300": {
@@ -2989,9 +4339,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 2.49,
       "highUsd": 24.99
     },
     "1611430": {
@@ -3000,9 +4355,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 11.99,
       "highUsd": 19.99
     },
     "1544020": {
@@ -3011,15 +4371,25 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "1942120": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 4.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 4.99,
           "onSale": false
         }
@@ -3033,6 +4403,11 @@
           "date": "2026-06-15",
           "priceUsd": 9.89,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": false
         }
       ],
       "lowUsd": 9.89,
@@ -3042,6 +4417,11 @@
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -3055,6 +4435,11 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": false
         }
       ],
       "lowUsd": 7.99,
@@ -3064,6 +4449,11 @@
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 14.79,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 14.79,
           "onSale": false
         }
@@ -3077,9 +4467,14 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.99,
+      "lowUsd": 3.99,
       "highUsd": 7.99
     },
     "2623190": {
@@ -3088,9 +4483,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 29.99,
       "highUsd": 49.99
     },
     "489830": {
@@ -3099,9 +4499,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 7.99,
       "highUsd": 39.99
     },
     "2621420": {
@@ -3110,9 +4515,14 @@
           "date": "2026-06-15",
           "priceUsd": 2.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 0.98,
+          "onSale": true
         }
       ],
-      "lowUsd": 2.99,
+      "lowUsd": 0.98,
       "highUsd": 2.99
     },
     "1730590": {
@@ -3121,9 +4531,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "2828860": {
@@ -3132,9 +4547,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 14.99,
       "highUsd": 29.99
     },
     "874260": {
@@ -3143,9 +4563,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.74,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 3.74,
       "highUsd": 24.99
     },
     "1087760": {
@@ -3154,9 +4579,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 2.49,
       "highUsd": 24.99
     },
     "731040": {
@@ -3165,9 +4595,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 8.99,
       "highUsd": 29.99
     },
     "2254890": {
@@ -3176,9 +4611,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 23.99,
       "highUsd": 29.99
     },
     "1498570": {
@@ -3187,9 +4627,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 9.99,
       "highUsd": 29.99
     },
     "2933130": {
@@ -3198,9 +4643,14 @@
           "date": "2026-06-15",
           "priceUsd": 13.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": true
         }
       ],
-      "lowUsd": 13.49,
+      "lowUsd": 9.89,
       "highUsd": 13.49
     },
     "1293160": {
@@ -3209,9 +4659,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 12.49,
       "highUsd": 14.99
     },
     "1449110": {
@@ -3220,9 +4675,14 @@
           "date": "2026-06-15",
           "priceUsd": 41.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 27.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 41.99,
+      "lowUsd": 27.99,
       "highUsd": 41.99
     },
     "1920490": {
@@ -3231,9 +4691,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 9.99,
       "highUsd": 39.99
     },
     "1304930": {
@@ -3242,9 +4707,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 11.99,
       "highUsd": 39.99
     },
     "402020": {
@@ -3253,9 +4723,14 @@
           "date": "2026-06-15",
           "priceUsd": 12.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.89,
+          "onSale": true
         }
       ],
-      "lowUsd": 12.99,
+      "lowUsd": 3.89,
       "highUsd": 12.99
     },
     "1492680": {
@@ -3264,9 +4739,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 7.99,
       "highUsd": 39.99
     },
     "1627570": {
@@ -3275,9 +4755,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.89,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.89,
+      "lowUsd": 7.49,
       "highUsd": 9.89
     },
     "1577120": {
@@ -3286,9 +4771,14 @@
           "date": "2026-06-15",
           "priceUsd": 10.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 10.49,
+      "lowUsd": 5.99,
       "highUsd": 10.49
     },
     "750130": {
@@ -3297,15 +4787,25 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 5.99,
       "highUsd": 39.99
     },
     "1057750": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 1.79,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 1.79,
           "onSale": false
         }
@@ -3319,9 +4819,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.99,
       "highUsd": 29.99
     },
     "835960": {
@@ -3330,10 +4835,15 @@
           "date": "2026-06-15",
           "priceUsd": 7.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": false
         }
       ],
       "lowUsd": 7.49,
-      "highUsd": 7.49
+      "highUsd": 9.99
     },
     "1684350": {
       "points": [
@@ -3341,9 +4851,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 3.49,
       "highUsd": 34.99
     },
     "499520": {
@@ -3352,9 +4867,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.49,
       "highUsd": 24.99
     },
     "1550010": {
@@ -3363,9 +4883,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 7.49,
       "highUsd": 24.99
     },
     "20920": {
@@ -3374,9 +4899,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 2.99,
       "highUsd": 19.99
     },
     "292030": {
@@ -3385,9 +4915,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "1985420": {
@@ -3396,15 +4931,25 @@
           "date": "2026-06-15",
           "priceUsd": 16.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 16.99,
+      "lowUsd": 13.59,
       "highUsd": 16.99
     },
     "1343240": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 6.24,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 6.24,
           "onSale": false
         }
@@ -3418,9 +4963,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "1154030": {
@@ -3429,9 +4979,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 26.39,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 26.39,
       "highUsd": 34.99
     },
     "2634950": {
@@ -3440,9 +4995,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 29.99,
       "highUsd": 49.99
     },
     "2464280": {
@@ -3451,9 +5011,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 20.09,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 20.09,
       "highUsd": 29.99
     },
     "1860510": {
@@ -3462,15 +5027,25 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 19.49,
       "highUsd": 29.99
     },
     "2178070": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 29.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 29.99,
           "onSale": false
         }
@@ -3484,9 +5059,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 17.99,
       "highUsd": 29.99
     },
     "1370050": {
@@ -3495,9 +5075,14 @@
           "date": "2026-06-15",
           "priceUsd": 4.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.99,
+      "lowUsd": 3.99,
       "highUsd": 4.99
     },
     "1164940": {
@@ -3506,9 +5091,14 @@
           "date": "2026-06-15",
           "priceUsd": 7.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.49,
+      "lowUsd": 5.99,
       "highUsd": 7.49
     },
     "1850510": {
@@ -3517,15 +5107,25 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 23.99,
       "highUsd": 59.99
     },
     "2687970": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 19.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 19.99,
           "onSale": false
         }
@@ -3539,9 +5139,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "319910": {
@@ -3550,9 +5155,14 @@
           "date": "2026-06-15",
           "priceUsd": 21.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 21.99,
+      "lowUsd": 2.19,
       "highUsd": 21.99
     },
     "392000": {
@@ -3561,9 +5171,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "1498740": {
@@ -3572,9 +5187,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 5.99,
       "highUsd": 19.99
     },
     "553420": {
@@ -3583,9 +5203,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 14.99,
       "highUsd": 29.99
     },
     "405820": {
@@ -3594,9 +5219,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 2.99,
       "highUsd": 19.99
     },
     "405830": {
@@ -3605,9 +5235,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "1996770": {
@@ -3616,15 +5251,25 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 8.99,
       "highUsd": 29.99
     },
     "1552810": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 5.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 5.99,
           "onSale": false
         }
@@ -3638,9 +5283,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 1.49,
       "highUsd": 29.99
     },
     "2172010": {
@@ -3649,9 +5299,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 29.99,
       "highUsd": 59.99
     },
     "988240": {
@@ -3660,9 +5315,14 @@
           "date": "2026-06-15",
           "priceUsd": 6.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 0.69,
+          "onSale": true
         }
       ],
-      "lowUsd": 6.99,
+      "lowUsd": 0.69,
       "highUsd": 6.99
     },
     "427290": {
@@ -3671,9 +5331,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 3.99,
       "highUsd": 39.99
     },
     "3284900": {
@@ -3682,9 +5347,14 @@
           "date": "2026-06-15",
           "priceUsd": 4.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 0.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.99,
+      "lowUsd": 0.99,
       "highUsd": 4.99
     },
     "594330": {
@@ -3693,9 +5363,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 20.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 20.99,
       "highUsd": 34.99
     },
     "2490990": {
@@ -3704,9 +5379,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 23.99,
       "highUsd": 59.99
     },
     "1316680": {
@@ -3715,9 +5395,14 @@
           "date": "2026-06-15",
           "priceUsd": 11.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 11.99,
+      "lowUsd": 7.19,
       "highUsd": 11.99
     },
     "2615540": {
@@ -3726,9 +5411,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 17.99,
       "highUsd": 19.99
     },
     "1159690": {
@@ -3737,9 +5427,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 14.99,
       "highUsd": 29.99
     },
     "2475480": {
@@ -3748,9 +5443,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 6.99,
       "highUsd": 9.99
     },
     "1876890": {
@@ -3759,9 +5459,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 17.49,
       "highUsd": 24.99
     },
     "2005010": {
@@ -3770,9 +5475,14 @@
           "date": "2026-06-15",
           "priceUsd": 21.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 21.99,
+      "lowUsd": 6.59,
       "highUsd": 21.99
     },
     "1288320": {
@@ -3781,9 +5491,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "320240": {
@@ -3792,15 +5507,25 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": false
         }
       ],
       "lowUsd": 14.99,
-      "highUsd": 14.99
+      "highUsd": 23.99
     },
     "1097350": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 5.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 5.99,
           "onSale": false
         }
@@ -3814,9 +5539,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "2459620": {
@@ -3825,9 +5555,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 7.49,
       "highUsd": 14.99
     },
     "1966700": {
@@ -3836,9 +5571,14 @@
           "date": "2026-06-15",
           "priceUsd": 12.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.94,
+          "onSale": true
         }
       ],
-      "lowUsd": 12.99,
+      "lowUsd": 1.94,
       "highUsd": 12.99
     },
     "3156770": {
@@ -3847,9 +5587,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 27.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 27.99,
       "highUsd": 39.99
     },
     "1448440": {
@@ -3858,9 +5603,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 15.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 15.99,
       "highUsd": 19.99
     },
     "612880": {
@@ -3869,9 +5619,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 4.79,
       "highUsd": 39.99
     },
     "350080": {
@@ -3880,15 +5635,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "552700": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -3902,9 +5667,14 @@
           "date": "2026-06-15",
           "priceUsd": 41.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 34.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 41.99,
+      "lowUsd": 34.99,
       "highUsd": 41.99
     },
     "899390": {
@@ -3913,9 +5683,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 0.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 0.99,
       "highUsd": 9.99
     },
     "2988580": {
@@ -3924,10 +5699,15 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": false
         }
       ],
       "lowUsd": 14.99,
-      "highUsd": 14.99
+      "highUsd": 19.99
     },
     "3717340": {
       "points": [
@@ -3935,9 +5715,14 @@
           "date": "2026-06-15",
           "priceUsd": 11.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 11.99,
+      "lowUsd": 1.99,
       "highUsd": 11.99
     },
     "846870": {
@@ -3946,9 +5731,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 19.99,
       "highUsd": 29.99
     },
     "688540": {
@@ -3957,15 +5747,25 @@
           "date": "2026-06-15",
           "priceUsd": 10.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 10.99,
+      "lowUsd": 5.99,
       "highUsd": 10.99
     },
     "2975190": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 4.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 4.99,
           "onSale": false
         }
@@ -3979,15 +5779,25 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 9.24,
       "highUsd": 24.99
     },
     "2101890": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 5.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 5.99,
           "onSale": false
         }
@@ -4001,6 +5811,11 @@
           "date": "2026-06-15",
           "priceUsd": 5.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": false
         }
       ],
       "lowUsd": 5.99,
@@ -4012,9 +5827,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 3.99,
       "highUsd": 9.99
     },
     "1915380": {
@@ -4023,9 +5843,14 @@
           "date": "2026-06-15",
           "priceUsd": 10.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 10.49,
+      "lowUsd": 6.24,
       "highUsd": 10.49
     },
     "712190": {
@@ -4034,10 +5859,15 @@
           "date": "2026-06-15",
           "priceUsd": 1.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": false
         }
       ],
       "lowUsd": 1.99,
-      "highUsd": 1.99
+      "highUsd": 2.99
     },
     "2383990": {
       "points": [
@@ -4045,9 +5875,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 7.99,
       "highUsd": 19.99
     },
     "1449280": {
@@ -4056,15 +5891,25 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 4.99,
       "highUsd": 24.99
     },
     "1139900": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 7.49,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 7.49,
           "onSale": false
         }
@@ -4078,6 +5923,11 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": false
         }
       ],
       "lowUsd": 7.99,
@@ -4089,9 +5939,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 14.99,
       "highUsd": 59.99
     },
     "1546400": {
@@ -4100,9 +5955,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.74,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 8.74,
       "highUsd": 24.99
     },
     "850190": {
@@ -4111,9 +5971,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 8.99,
       "highUsd": 29.99
     },
     "1593500": {
@@ -4122,15 +5987,25 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 19.99,
       "highUsd": 49.99
     },
     "928960": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -4144,9 +6019,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.69,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 6.69,
       "highUsd": 9.99
     },
     "1496790": {
@@ -4155,9 +6035,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 8.99,
       "highUsd": 59.99
     },
     "2110820": {
@@ -4166,15 +6051,25 @@
           "date": "2026-06-15",
           "priceUsd": 6.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.39,
+          "onSale": true
         }
       ],
-      "lowUsd": 6.99,
+      "lowUsd": 1.39,
       "highUsd": 6.99
     },
     "3070520": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 4.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 4.99,
           "onSale": false
         }
@@ -4188,9 +6083,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "1371690": {
@@ -4199,9 +6099,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.74,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 3.74,
       "highUsd": 24.99
     },
     "1123050": {
@@ -4210,15 +6115,25 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 9.99,
       "highUsd": 24.99
     },
     "2299080": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 11.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 11.99,
           "onSale": false
         }
@@ -4232,9 +6147,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 23.99,
       "highUsd": 29.99
     },
     "2661300": {
@@ -4243,9 +6163,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 23.99,
       "highUsd": 29.99
     },
     "1384160": {
@@ -4254,9 +6179,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "1672500": {
@@ -4265,9 +6195,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 23.99,
       "highUsd": 29.99
     },
     "2206210": {
@@ -4276,9 +6211,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "2397300": {
@@ -4287,9 +6227,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 22.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 22.49,
       "highUsd": 24.99
     },
     "220": {
@@ -4298,9 +6243,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 1.99,
       "highUsd": 9.99
     },
     "546560": {
@@ -4309,9 +6259,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 14.99,
       "highUsd": 59.99
     },
     "341940": {
@@ -4320,9 +6275,14 @@
           "date": "2026-06-15",
           "priceUsd": 5.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 5.99,
+      "lowUsd": 1.49,
       "highUsd": 5.99
     },
     "3726370": {
@@ -4331,9 +6291,14 @@
           "date": "2026-06-15",
           "priceUsd": 17.5,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.75,
+          "onSale": true
         }
       ],
-      "lowUsd": 17.5,
+      "lowUsd": 8.75,
       "highUsd": 17.5
     },
     "1620730": {
@@ -4342,15 +6307,25 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 9.99,
       "highUsd": 49.99
     },
     "414340": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 7.49,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 7.49,
           "onSale": false
         }
@@ -4364,6 +6339,11 @@
           "date": "2026-06-15",
           "priceUsd": 5.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": false
         }
       ],
       "lowUsd": 5.99,
@@ -4373,6 +6353,11 @@
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -4386,6 +6371,11 @@
           "date": "2026-06-15",
           "priceUsd": 5.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": false
         }
       ],
       "lowUsd": 5.99,
@@ -4397,9 +6387,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 9.89,
       "highUsd": 14.99
     },
     "1297680": {
@@ -4408,9 +6403,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.74,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 3.74,
       "highUsd": 14.99
     },
     "1817230": {
@@ -4419,9 +6419,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 11.99,
       "highUsd": 29.99
     },
     "1583230": {
@@ -4430,9 +6435,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 9.99,
       "highUsd": 39.99
     },
     "2069250": {
@@ -4441,9 +6451,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 29.99,
       "highUsd": 59.99
     },
     "404680": {
@@ -4452,9 +6467,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "990080": {
@@ -4463,9 +6483,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "367520": {
@@ -4474,9 +6499,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 7.49,
       "highUsd": 14.99
     },
     "2881660": {
@@ -4485,9 +6515,14 @@
           "date": "2026-06-15",
           "priceUsd": 12.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 12.99,
+      "lowUsd": 5.19,
       "highUsd": 12.99
     },
     "1840080": {
@@ -4496,9 +6531,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 19.79,
       "highUsd": 59.99
     },
     "2420110": {
@@ -4507,9 +6547,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 29.99,
       "highUsd": 59.99
     },
     "2561580": {
@@ -4518,9 +6563,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 24.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 24.99,
       "highUsd": 49.99
     },
     "523660": {
@@ -4529,9 +6579,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 14.99,
       "highUsd": 24.99
     },
     "1149460": {
@@ -4540,9 +6595,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.74,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 3.74,
       "highUsd": 34.99
     },
     "1567000": {
@@ -4551,9 +6611,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 5.99,
       "highUsd": 19.99
     },
     "2009100": {
@@ -4562,9 +6627,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "1535780": {
@@ -4573,9 +6643,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "2116120": {
@@ -4584,9 +6659,14 @@
           "date": "2026-06-15",
           "priceUsd": 21.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 21.99,
+      "lowUsd": 17.59,
       "highUsd": 21.99
     },
     "1373960": {
@@ -4595,15 +6675,25 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 7.49,
       "highUsd": 24.99
     },
     "1172650": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 1.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 1.99,
           "onSale": false
         }
@@ -4617,9 +6707,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 23.99,
       "highUsd": 59.99
     },
     "627270": {
@@ -4628,9 +6723,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 4.99,
       "highUsd": 49.99
     },
     "2060870": {
@@ -4639,9 +6739,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 0.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 0.99,
       "highUsd": 9.99
     },
     "448370": {
@@ -4650,9 +6755,14 @@
           "date": "2026-06-15",
           "priceUsd": 5.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 5.99,
+      "lowUsd": 1.19,
       "highUsd": 5.99
     },
     "1153410": {
@@ -4661,9 +6771,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 12.24,
       "highUsd": 34.99
     },
     "638230": {
@@ -4672,15 +6787,25 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 2.99,
       "highUsd": 14.99
     },
     "973810": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 29.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 29.99,
           "onSale": false
         }
@@ -4694,9 +6819,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 3.99,
       "highUsd": 9.99
     },
     "8190": {
@@ -4705,9 +6835,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 1.49,
       "highUsd": 14.99
     },
     "1370140": {
@@ -4716,9 +6851,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "1376200": {
@@ -4727,9 +6867,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.99,
       "highUsd": 24.99
     },
     "1954200": {
@@ -4738,9 +6883,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 11.99,
       "highUsd": 39.99
     },
     "2680010": {
@@ -4749,9 +6899,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 35.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 35.99,
       "highUsd": 59.99
     },
     "1737400": {
@@ -4760,9 +6915,14 @@
           "date": "2026-06-15",
           "priceUsd": 12.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.89,
+          "onSale": true
         }
       ],
-      "lowUsd": 12.99,
+      "lowUsd": 3.89,
       "highUsd": 12.99
     },
     "1430190": {
@@ -4771,9 +6931,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 15.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 15.99,
       "highUsd": 39.99
     },
     "2319390": {
@@ -4782,9 +6947,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 5.99,
       "highUsd": 19.99
     },
     "1946700": {
@@ -4793,9 +6963,14 @@
           "date": "2026-06-15",
           "priceUsd": 11.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 10.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 11.99,
+      "lowUsd": 10.49,
       "highUsd": 11.99
     },
     "3571710": {
@@ -4804,9 +6979,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "550": {
@@ -4815,9 +6995,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 1.99,
       "highUsd": 9.99
     },
     "920210": {
@@ -4826,9 +7011,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 4.99,
       "highUsd": 49.99
     },
     "2428810": {
@@ -4837,15 +7027,25 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 9.99,
       "highUsd": 39.99
     },
     "1627720": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 29.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 29.99,
           "onSale": false
         }
@@ -4859,9 +7059,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 7.99,
       "highUsd": 39.99
     },
     "1874000": {
@@ -4870,9 +7075,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 19.99,
       "highUsd": 49.99
     },
     "936790": {
@@ -4881,9 +7091,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 17.99,
       "highUsd": 59.99
     },
     "1677110": {
@@ -4892,9 +7107,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": false
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 23.99,
       "highUsd": 24.99
     },
     "3282700": {
@@ -4903,9 +7123,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 5.99,
       "highUsd": 9.99
     },
     "424840": {
@@ -4914,9 +7139,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "860510": {
@@ -4925,9 +7155,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 9.89,
       "highUsd": 29.99
     },
     "1392860": {
@@ -4936,9 +7171,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "1049890": {
@@ -4947,9 +7187,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 12.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 12.49,
       "highUsd": 24.99
     },
     "2658450": {
@@ -4958,15 +7203,25 @@
           "date": "2026-06-15",
           "priceUsd": 44.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 24.74,
+          "onSale": true
         }
       ],
-      "lowUsd": 44.99,
+      "lowUsd": 24.74,
       "highUsd": 44.99
     },
     "2455070": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 5.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 5.99,
           "onSale": false
         }
@@ -4980,9 +7235,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 8.99,
       "highUsd": 29.99
     },
     "65730": {
@@ -4991,9 +7251,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "1933000": {
@@ -5002,9 +7267,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 20.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 20.99,
       "highUsd": 29.99
     },
     "1729740": {
@@ -5013,9 +7283,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 11.99,
       "highUsd": 19.99
     },
     "3452900": {
@@ -5024,15 +7299,25 @@
           "date": "2026-06-15",
           "priceUsd": 7.89,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.89,
+      "lowUsd": 5.49,
       "highUsd": 7.89
     },
     "1030840": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 5.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 5.99,
           "onSale": false
         }
@@ -5046,9 +7331,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 29.99,
       "highUsd": 34.99
     },
     "1721060": {
@@ -5057,9 +7347,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 15.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 15.99,
       "highUsd": 39.99
     },
     "629820": {
@@ -5068,9 +7363,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 3.99,
       "highUsd": 39.99
     },
     "515960": {
@@ -5079,9 +7379,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "1088850": {
@@ -5090,9 +7395,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 8.99,
       "highUsd": 59.99
     },
     "368260": {
@@ -5101,9 +7411,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 5.99,
       "highUsd": 59.99
     },
     "204100": {
@@ -5112,9 +7427,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 5.99,
       "highUsd": 19.99
     },
     "2000890": {
@@ -5123,15 +7443,25 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 14.99,
       "highUsd": 29.99
     },
     "3949190": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 7.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 7.99,
           "onSale": false
         }
@@ -5145,15 +7475,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "3539440": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 4.19,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 4.19,
           "onSale": false
         }
@@ -5167,6 +7507,11 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": false
         }
       ],
       "lowUsd": 19.99,
@@ -5176,6 +7521,11 @@
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 19.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 19.99,
           "onSale": false
         }
@@ -5189,9 +7539,14 @@
           "date": "2026-06-15",
           "priceUsd": 69.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 69.99,
+      "lowUsd": 29.99,
       "highUsd": 69.99
     },
     "286690": {
@@ -5200,9 +7555,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "412020": {
@@ -5211,9 +7571,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.99,
       "highUsd": 29.99
     },
     "287390": {
@@ -5222,15 +7587,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "1672970": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -5244,9 +7619,14 @@
           "date": "2026-06-15",
           "priceUsd": 4.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.49,
+      "lowUsd": 2.24,
       "highUsd": 4.49
     },
     "1798950": {
@@ -5255,9 +7635,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 2.49,
       "highUsd": 9.99
     },
     "449610": {
@@ -5266,9 +7651,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 9.89,
       "highUsd": 29.99
     },
     "1209360": {
@@ -5277,9 +7667,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 1.99,
       "highUsd": 39.99
     },
     "1442450": {
@@ -5288,9 +7683,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "629760": {
@@ -5299,9 +7699,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.99,
       "highUsd": 29.99
     },
     "1971870": {
@@ -5310,15 +7715,25 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 7.49,
       "highUsd": 49.99
     },
     "1110910": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 29.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 29.99,
           "onSale": false
         }
@@ -5332,9 +7747,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 6.24,
       "highUsd": 24.99
     },
     "1369670": {
@@ -5343,9 +7763,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 15.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 15.99,
       "highUsd": 19.99
     },
     "760060": {
@@ -5354,9 +7779,14 @@
           "date": "2026-06-15",
           "priceUsd": 34.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 10.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 34.99,
+      "lowUsd": 10.49,
       "highUsd": 34.99
     },
     "798290": {
@@ -5365,15 +7795,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "557340": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 3.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 3.99,
           "onSale": false
         }
@@ -5387,9 +7827,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.59,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 6.59,
       "highUsd": 19.99
     },
     "2680520": {
@@ -5398,9 +7843,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.9,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.9,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.9,
+      "lowUsd": 3.9,
       "highUsd": 9.9
     },
     "1222370": {
@@ -5409,9 +7859,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 5.99,
       "highUsd": 39.99
     },
     "1222680": {
@@ -5420,15 +7875,25 @@
           "date": "2026-06-15",
           "priceUsd": 69.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 69.99,
+      "lowUsd": 3.49,
       "highUsd": 69.99
     },
     "1454970": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 19.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 19.99,
           "onSale": false
         }
@@ -5442,9 +7907,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 6.99,
       "highUsd": 49.99
     },
     "1113560": {
@@ -5453,9 +7923,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 23.99,
       "highUsd": 59.99
     },
     "524220": {
@@ -5464,9 +7939,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 15.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 15.99,
       "highUsd": 39.99
     },
     "1928980": {
@@ -5475,9 +7955,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "1051690": {
@@ -5486,9 +7971,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 9.99,
       "highUsd": 24.99
     },
     "3287520": {
@@ -5497,15 +7987,25 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 19.99,
       "highUsd": 24.99
     },
     "485510": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 7.49,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 7.49,
           "onSale": false
         }
@@ -5519,9 +8019,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 23.99,
       "highUsd": 59.99
     },
     "1939970": {
@@ -5530,9 +8035,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 2.49,
       "highUsd": 24.99
     },
     "4199440": {
@@ -5541,9 +8051,14 @@
           "date": "2026-06-15",
           "priceUsd": 3.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 3.99,
+      "lowUsd": 1.99,
       "highUsd": 3.99
     },
     "1386900": {
@@ -5552,9 +8067,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "1622710": {
@@ -5563,9 +8083,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 10.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 10.49,
       "highUsd": 29.99
     },
     "921570": {
@@ -5574,9 +8099,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 17.99,
       "highUsd": 59.99
     },
     "1971650": {
@@ -5585,15 +8115,25 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 23.99,
       "highUsd": 59.99
     },
     "2893820": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 19.49,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 19.49,
           "onSale": false
         }
@@ -5607,9 +8147,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 2.79,
       "highUsd": 9.99
     },
     "587620": {
@@ -5618,9 +8163,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "1835190": {
@@ -5629,9 +8179,14 @@
           "date": "2026-06-15",
           "priceUsd": 17.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 10.97,
+          "onSale": true
         }
       ],
-      "lowUsd": 17.99,
+      "lowUsd": 10.97,
       "highUsd": 17.99
     },
     "1089090": {
@@ -5640,9 +8195,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 7.99,
       "highUsd": 39.99
     },
     "2500750": {
@@ -5651,15 +8211,25 @@
           "date": "2026-06-15",
           "priceUsd": 4.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.74,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.99,
+      "lowUsd": 3.74,
       "highUsd": 4.99
     },
     "2681230": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 6.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 6.99,
           "onSale": false
         }
@@ -5673,15 +8243,25 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 7.49,
       "highUsd": 29.99
     },
     "1057090": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 7.49,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 7.49,
           "onSale": false
         }
@@ -5695,9 +8275,14 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 8.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 8.99,
       "highUsd": 14.99
     },
     "680420": {
@@ -5706,15 +8291,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 5.99,
       "highUsd": 19.99
     },
     "389670": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 39.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 39.99,
           "onSale": false
         }
@@ -5728,6 +8323,11 @@
           "date": "2026-06-15",
           "priceUsd": 9.89,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": false
         }
       ],
       "lowUsd": 9.89,
@@ -5739,9 +8339,14 @@
           "date": "2026-06-15",
           "priceUsd": 4.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 4.99,
+      "lowUsd": 1.99,
       "highUsd": 4.99
     },
     "986680": {
@@ -5750,9 +8355,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 11.99,
       "highUsd": 19.99
     },
     "1623730": {
@@ -5761,9 +8371,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 20.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 20.99,
       "highUsd": 29.99
     },
     "1016360": {
@@ -5772,9 +8387,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "2161700": {
@@ -5783,15 +8403,25 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 17.99,
       "highUsd": 59.99
     },
     "989440": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -5805,15 +8435,25 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 4.99,
       "highUsd": 24.99
     },
     "485030": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 1.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 1.99,
           "onSale": false
         }
@@ -5827,9 +8467,14 @@
           "date": "2026-06-15",
           "priceUsd": 44.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 44.99,
+      "lowUsd": 11.24,
       "highUsd": 44.99
     },
     "1183850": {
@@ -5838,9 +8483,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 1.99,
       "highUsd": 19.99
     },
     "997010": {
@@ -5849,9 +8499,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.99,
       "highUsd": 29.99
     },
     "620": {
@@ -5860,9 +8515,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 1.99,
       "highUsd": 9.99
     },
     "707030": {
@@ -5871,9 +8531,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "1678430": {
@@ -5882,9 +8547,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 3.99,
       "highUsd": 19.99
     },
     "2751000": {
@@ -5893,9 +8563,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 5.99,
       "highUsd": 29.99
     },
     "2941710": {
@@ -5904,9 +8579,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 20.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 20.99,
       "highUsd": 29.99
     },
     "2585830": {
@@ -5915,9 +8595,14 @@
           "date": "2026-06-15",
           "priceUsd": 16.24,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": false
         }
       ],
-      "lowUsd": 16.24,
+      "lowUsd": 14.99,
       "highUsd": 16.24
     },
     "2365810": {
@@ -5926,9 +8611,14 @@
           "date": "2026-06-15",
           "priceUsd": 5.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.19,
+          "onSale": true
         }
       ],
-      "lowUsd": 5.99,
+      "lowUsd": 4.19,
       "highUsd": 5.99
     },
     "607080": {
@@ -5937,9 +8627,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 14.99,
       "highUsd": 59.99
     },
     "1186640": {
@@ -5948,9 +8643,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.09,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 2.09,
       "highUsd": 29.99
     },
     "1564220": {
@@ -5959,9 +8659,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "359100": {
@@ -5970,9 +8675,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 6.24,
       "highUsd": 24.99
     },
     "2310": {
@@ -5981,9 +8691,14 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 9.99,
+      "lowUsd": 3.99,
       "highUsd": 9.99
     },
     "2742750": {
@@ -5992,9 +8707,14 @@
           "date": "2026-06-15",
           "priceUsd": 6.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.04,
+          "onSale": true
         }
       ],
-      "lowUsd": 6.99,
+      "lowUsd": 1.04,
       "highUsd": 6.99
     },
     "722560": {
@@ -6003,9 +8723,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 4.99,
       "highUsd": 19.99
     },
     "648800": {
@@ -6014,15 +8739,25 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 13.39,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 13.39,
       "highUsd": 19.99
     },
     "1094420": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 3.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 3.99,
           "onSale": false
         }
@@ -6036,6 +8771,11 @@
           "date": "2026-06-15",
           "priceUsd": 6.24,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.24,
+          "onSale": false
         }
       ],
       "lowUsd": 6.24,
@@ -6047,9 +8787,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 19.99,
       "highUsd": 49.99
     },
     "1174180": {
@@ -6058,9 +8803,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 14.99,
       "highUsd": 59.99
     },
     "1294810": {
@@ -6069,15 +8819,25 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 19.99,
       "highUsd": 39.99
     },
     "941570": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 1.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 1.99,
           "onSale": false
         }
@@ -6091,9 +8851,14 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 4.99,
       "highUsd": 49.99
     },
     "617290": {
@@ -6102,15 +8867,25 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 7.99,
       "highUsd": 39.99
     },
     "2050650": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 9.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 9.99,
           "onSale": false
         }
@@ -6124,6 +8899,11 @@
           "date": "2026-06-15",
           "priceUsd": 9.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": false
         }
       ],
       "lowUsd": 9.99,
@@ -6133,6 +8913,11 @@
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 14.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 14.99,
           "onSale": false
         }
@@ -6146,9 +8931,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 19.79,
       "highUsd": 59.99
     },
     "1259980": {
@@ -6157,9 +8947,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 5.99,
       "highUsd": 39.99
     },
     "1650010": {
@@ -6168,15 +8963,25 @@
           "date": "2026-06-15",
           "priceUsd": 49.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 49.99,
+      "lowUsd": 9.99,
       "highUsd": 49.99
     },
     "493200": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 29.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 29.99,
           "onSale": false
         }
@@ -6190,9 +8995,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 9.99,
       "highUsd": 19.99
     },
     "2319640": {
@@ -6201,15 +9011,25 @@
           "date": "2026-06-15",
           "priceUsd": 12.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.93,
+          "onSale": true
         }
       ],
-      "lowUsd": 12.99,
+      "lowUsd": 4.93,
       "highUsd": 12.99
     },
     "1681430": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 3.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 3.99,
           "onSale": false
         }
@@ -6223,9 +9043,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 14.99,
       "highUsd": 24.99
     },
     "1253920": {
@@ -6234,9 +9059,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 9.99,
       "highUsd": 24.99
     },
     "606160": {
@@ -6245,9 +9075,14 @@
           "date": "2026-06-15",
           "priceUsd": 17.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 17.49,
+      "lowUsd": 14.99,
       "highUsd": 17.49
     },
     "2785280": {
@@ -6256,15 +9091,25 @@
           "date": "2026-06-15",
           "priceUsd": 6.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 5.24,
+          "onSale": true
         }
       ],
-      "lowUsd": 6.99,
+      "lowUsd": 5.24,
       "highUsd": 6.99
     },
     "464060": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 1.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 1.99,
           "onSale": false
         }
@@ -6278,9 +9123,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 35.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 35.99,
       "highUsd": 59.99
     },
     "1599660": {
@@ -6289,9 +9139,14 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 19.79,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 19.79,
       "highUsd": 59.99
     },
     "1979440": {
@@ -6300,9 +9155,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 23.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 23.99,
       "highUsd": 29.99
     },
     "1119840": {
@@ -6311,9 +9171,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 9.99,
       "highUsd": 24.99
     },
     "526870": {
@@ -6322,9 +9187,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 27.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 27.99,
       "highUsd": 39.99
     },
     "1196090": {
@@ -6333,15 +9203,25 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 1.49,
       "highUsd": 29.99
     },
     "1154830": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 24.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 24.99,
           "onSale": false
         }
@@ -6355,6 +9235,11 @@
           "date": "2026-06-15",
           "priceUsd": 3.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": false
         }
       ],
       "lowUsd": 3.99,
@@ -6366,9 +9251,14 @@
           "date": "2026-06-15",
           "priceUsd": 19.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 15.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 19.99,
+      "lowUsd": 15.99,
       "highUsd": 19.99
     },
     "513710": {
@@ -6377,9 +9267,14 @@
           "date": "2026-06-15",
           "priceUsd": 44.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 17.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 44.99,
+      "lowUsd": 17.99,
       "highUsd": 44.99
     },
     "695330": {
@@ -6388,9 +9283,14 @@
           "date": "2026-06-15",
           "priceUsd": 24.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 24.99,
+      "lowUsd": 9.99,
       "highUsd": 24.99
     },
     "1566390": {
@@ -6399,9 +9299,14 @@
           "date": "2026-06-15",
           "priceUsd": 29.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 11.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 29.99,
+      "lowUsd": 11.99,
       "highUsd": 29.99
     },
     "814380": {
@@ -6410,15 +9315,25 @@
           "date": "2026-06-15",
           "priceUsd": 59.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 59.99,
+      "lowUsd": 29.99,
       "highUsd": 59.99
     },
     "2461850": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 12.49,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 12.49,
           "onSale": false
         }
@@ -6432,6 +9347,11 @@
           "date": "2026-06-15",
           "priceUsd": 7.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": false
         }
       ],
       "lowUsd": 7.99,
@@ -6441,6 +9361,11 @@
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 4.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 4.99,
           "onSale": false
         }
@@ -6454,15 +9379,25 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 3.99,
       "highUsd": 39.99
     },
     "324800": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 2.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 2.99,
           "onSale": false
         }
@@ -6476,9 +9411,14 @@
           "date": "2026-06-15",
           "priceUsd": 11.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 11.99,
+      "lowUsd": 7.99,
       "highUsd": 11.99
     },
     "2868100": {
@@ -6487,15 +9427,25 @@
           "date": "2026-06-15",
           "priceUsd": 14.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 7.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 14.99,
+      "lowUsd": 7.49,
       "highUsd": 14.99
     },
     "878670": {
       "points": [
         {
           "date": "2026-06-15",
+          "priceUsd": 29.99,
+          "onSale": false
+        },
+        {
+          "date": "2026-12-21",
           "priceUsd": 29.99,
           "onSale": false
         }
@@ -6509,9 +9459,14 @@
           "date": "2026-06-15",
           "priceUsd": 44.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 4.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 44.99,
+      "lowUsd": 4.49,
       "highUsd": 44.99
     },
     "1949030": {
@@ -6520,9 +9475,14 @@
           "date": "2026-06-15",
           "priceUsd": 39.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 3.99,
+          "onSale": true
         }
       ],
-      "lowUsd": 39.99,
+      "lowUsd": 3.99,
       "highUsd": 39.99
     },
     "1340180": {
@@ -6531,9 +9491,14 @@
           "date": "2026-06-15",
           "priceUsd": 7.49,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 6.49,
+          "onSale": true
         }
       ],
-      "lowUsd": 7.49,
+      "lowUsd": 6.49,
       "highUsd": 7.49
     },
     "2779730": {
@@ -6542,10 +9507,158 @@
           "date": "2026-06-15",
           "priceUsd": 8.99,
           "onSale": false
+        },
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.6,
+          "onSale": true
         }
       ],
-      "lowUsd": 8.99,
+      "lowUsd": 2.6,
       "highUsd": 8.99
+    },
+    "1843540": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 1.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 1.99,
+      "highUsd": 1.99
+    },
+    "3448650": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 39.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 39.99,
+      "highUsd": 39.99
+    },
+    "2412960": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 14.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 14.99,
+      "highUsd": 14.99
+    },
+    "3124540": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 15.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 15.99,
+      "highUsd": 15.99
+    },
+    "2806050": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 29.99,
+      "highUsd": 29.99
+    },
+    "2584270": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 34.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 34.99,
+      "highUsd": 34.99
+    },
+    "2688780": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.95,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 9.95,
+      "highUsd": 9.95
+    },
+    "816090": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 2.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 2.99,
+      "highUsd": 2.99
+    },
+    "2075800": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 34.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 34.99,
+      "highUsd": 34.99
+    },
+    "3483510": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 41.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 41.99,
+      "highUsd": 41.99
+    },
+    "1783560": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 26.24,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 26.24,
+      "highUsd": 26.24
+    },
+    "1436700": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 9.89,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 9.89,
+      "highUsd": 9.89
+    },
+    "2828710": {
+      "points": [
+        {
+          "date": "2026-12-21",
+          "priceUsd": 29.99,
+          "onSale": false
+        }
+      ],
+      "lowUsd": 29.99,
+      "highUsd": 29.99
     }
   }
 }
